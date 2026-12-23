@@ -303,7 +303,7 @@ section.tight{padding:clamp(60px,7vw,90px) 0}
    ================================================================ */
 .gallery-grid{columns:3;column-gap:22px}
 .g-item{break-inside:avoid;margin-bottom:22px;position:relative;overflow:hidden;border:1px solid var(--cream-line);background:var(--navy-800)}
-.g-item img{width:100%;filter:saturate(.9);transition:transform 1.2s cubic-bezier(.22,.7,.3,1)}
+.g-item img{width:100%;height:auto;filter:saturate(.9);transition:transform 1.2s cubic-bezier(.22,.7,.3,1)}
 .g-item:hover img{transform:scale(1.03)}
 .g-item figcaption{
   padding:16px 20px 18px;border-top:1px solid var(--cream-line);
